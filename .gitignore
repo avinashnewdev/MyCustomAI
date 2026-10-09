@@ -1,0 +1,32 @@
+# Compiled Executables and Binaries
+*.exe
+*.o
+*.out
+*.app
+a.out
+server        # Tumhari compile ki hui custom binary file
+server.exe    # Agar tum Windows par compile karoge
+
+# Build Directories
+build/
+bin/
+obj/
+
+# Security & Secret Keys (AI API keys ke liye sabse zaroori)
+.env
+*.env
+secrets.json
+config.json
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
