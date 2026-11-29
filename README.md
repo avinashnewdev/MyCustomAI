@@ -1,7 +1,11 @@
-# VectorDB — Build a Vector Database from Scratch in C++
+# MyCustomAI — Vector Database & Local AI Engine
 
-A fully working **Vector Database** built from scratch in C++ with a web UI.  
+A fully working **Vector Database and Retrieval-Augmented Generation (RAG) engine** built from scratch in C++ with a modern web UI.  
 Implements **HNSW**, **KD-Tree**, and **Brute Force** search algorithms side-by-side, plus a **RAG pipeline** powered by a local LLM via Ollama.
+
+![MyCustomAI application sample](assets/mycustomai-sample.webp)
+
+> **MyCustomAI** combines vector search, semantic visualization, document embeddings, and a local AI-powered RAG pipeline.
 
 > Built as an educational project to show how production vector databases like Pinecone, Weaviate, and Chroma actually work under the hood.
 
@@ -131,8 +135,8 @@ You should see both models listed.
 Open **PowerShell** and run:
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/VectorDB.git
-cd VectorDB
+git clone https://github.com/avinashnewdev/MyCustomAI.git
+cd MyCustomAI
 ```
 
 *(Replace `YOUR_USERNAME` with the actual GitHub username)*
@@ -270,7 +274,9 @@ curl -X POST http://localhost:8080/doc/ask `
 ## Project Structure
 
 ```
-VectorDB/
+MyCustomAI/
+├── assets/
+│   └── mycustomai-sample.webp  ← Original application screenshot
 ├── main.cpp        ← C++ backend (HNSW, KD-Tree, BruteForce, REST API, RAG)
 ├── httplib.h       ← Single-header HTTP server library (cpp-httplib)
 ├── index.html      ← Frontend (PCA scatter plot, chat UI, benchmark)
